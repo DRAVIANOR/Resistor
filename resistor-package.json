@@ -1,0 +1,22 @@
+{
+  "name": "widerstands-rechner",
+  "version": "1.0.0",
+  "description": "Resistor Color Code Calculator - Android App",
+  "main": "index.js",
+  "scripts": {
+    "build":     "echo 'Kein Build-Schritt nötig – HTML ist ready-to-go'",
+    "android":   "npx cap sync android && npx cap open android",
+    "sync":      "npx cap sync",
+    "run:android": "npx cap run android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli":     "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "keywords": ["resistor", "electronics", "capacitor", "android"],
+  "author": "Dein Name",
+  "license": "MIT"
+}
